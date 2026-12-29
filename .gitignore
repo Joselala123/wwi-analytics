@@ -1,0 +1,23 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# Database files
+*.bacpac
+*.bak
+*.dump
+
+# Operating system
+.DS_Store
+Thumbs.db

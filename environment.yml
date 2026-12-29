@@ -1,0 +1,14 @@
+name: wwi-analytics
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12
+  - pip
+  - pandas
+  - sqlalchemy>=2.0
+  - python-dotenv
+  - pytest
+  - pip:
+      - "psycopg[binary]>=3.2"
