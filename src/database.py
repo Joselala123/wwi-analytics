@@ -18,20 +18,3 @@ def get_engine():
     engine = create_engine(url)
 
     return engine
-
-if __name__ == "__main__":
-
-    engine = get_engine()
-
-    with engine.connect() as connection:
-
-        query = text("""
-            SELECT
-                current_database() AS database_name,
-                current_user AS username,
-                version() AS postgres_version;
-        """)
-
-        result = connection.execute(query)
-
-        print(result.mappings().one())
